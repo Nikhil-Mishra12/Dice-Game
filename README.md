@@ -1,12 +1,27 @@
-# React + Vite
+# 🎲 React Dice Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive *Dice Game* built with *React* where players roll dice and the app decides the winner.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+👉 [Click here to play the game](http://dicegamess.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- 🎲 Roll dice with a single click  
+- 🏆 Displays the winner instantly  
+- 🔄 Reset option to start a new round  
+- ⚡ Built with *React* for fast performance  
+- 📱 Fully responsive for mobile & desktop
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
+- *React (Hooks & Components)*
+- *CSS*
+- *JavaScript (ES6)*
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 How to Play
+1. Click the *Roll Dice* button.  
+2. Two dice roll and the winner is displayed (Player 1, Player 2, or Draw).  
+3. Click *Reset* to play again.
+
+---
+
+Made with ❤ using React.
